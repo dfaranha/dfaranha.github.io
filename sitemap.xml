@@ -11,10 +11,10 @@
     <loc>/authors/</loc>
     <lastmod>2026-03-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/authors/diego-f.-aranha/</loc>
+    <loc>/</loc>
     <lastmod>2026-03-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/</loc>
+    <loc>/authors/diego-f.-aranha/</loc>
     <lastmod>2026-03-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/event/</loc>
@@ -72,6 +72,9 @@
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/publication/aranhahm26/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/authors/marcos-a.-simplicio-jr./</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/authors/marius-a.-aardal/</loc>
@@ -893,9 +896,6 @@
     <loc>/publication/aranha18/</loc>
     <lastmod>2018-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/authors/pedro-y.-s.-barbosa/</loc>
-    <lastmod>2018-01-01T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>/publication/florianoaas18br/</loc>
     <lastmod>2018-01-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -1450,7 +1450,5 @@
     <loc>/courses/</loc>
   </url><url>
     <loc>/authors/admin/</loc>
-  </url><url>
-    <loc>/authors/marcos-a.-simplicio-jr./</loc>
   </url>
 </urlset>
